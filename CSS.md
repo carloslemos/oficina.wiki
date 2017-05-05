@@ -1,10 +1,10 @@
-#O que é CSS?
+# O que é CSS?
 Cascading Style Sheets é uma folha de estilos utilizada para descrever a apresentação de um documento escrito em linguagem de marcação. 
 
-###Para que serve isso?
+### Para que serve isso?
 CSS foi originalmente criado para permitir a separação do conteúdo de um documento dos aspectos visuais de sua apresentação. Uma mesma folha de estilos pode ser utilizada em diferentes páginas de um mesmo site, simplificando a replicação de estilos e otimizando o carregamento da página.
 
-###Sintaxe do arquivo
+### Sintaxe do arquivo
 É relativamente simples e usa uma série de palavras da língua inglesa para várias propriedades de estilo. A folha de estilo consiste em uma lista de regras e cada uma possui um ou mais __seletores__ e um __bloco de declaração__  
   
 Os __seletores__ podem ser aplicados a:
@@ -17,7 +17,7 @@ Os __seletores__ podem ser aplicados a:
 
 Os __blocos de declaração__ são declarado entre chaves `{...}`. Cada declaração consiste em uma _propriedade_, dois pontos `:` e um _valor_. Em caso de múltiplas declarações, estas devem ser separadas por um ponto-e-vírgula `;`
 
-#Construindo sua 1ª folha de estilos
+# Construindo sua 1ª folha de estilos
 Utilizando o HTML do exercício anterior você deve:
 
 1. Criar um espaço de respiro da imagem em relação ao topo em 100 pixels
