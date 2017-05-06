@@ -69,4 +69,3 @@
 
 * vamos dissecar o nosso jogo
 * separando o que é estilo, o que é estrutura e o que é a parte dinâmica do jogo
-* vamos codar essa bagaça
