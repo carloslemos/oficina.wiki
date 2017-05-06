@@ -1,5 +1,5 @@
 # Hackeando Jornalismo + Criatividade
-Apesar de acreditar que [escrever bem ainda é uma boa tecnologia](https://www.washingtonpost.com/news/achenblog/wp/2015/10/29/good-writing-is-good-technology/) ainda que o Facebook [não pense assim](http://kottke.org/16/06/facebook-is-wrong-text-is-deathless), existe um mundo aí de possibilidades no processo de contar histórias e você não precisa ser o próximo Linus Torvalds para experimentar e brincar um pouco.
+Apesar de acreditar que [escrever bem ainda é uma boa tecnologia](https://www.washingtonpost.com/news/achenblog/wp/2015/10/29/good-writing-is-good-technology/), mesmo que o Facebook [não pense assim](http://kottke.org/16/06/facebook-is-wrong-text-is-deathless), existe um mundo de possibilidades no processo de contar histórias e você não precisa ser o próximo Linus Torvalds para experimentar e brincar um pouco.
 
 ### Isso aqui é legal...
 ... mas será que dá para planejar um lance como esses aqui sem uma baita™ equipe?
