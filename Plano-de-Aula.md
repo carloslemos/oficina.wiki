@@ -47,6 +47,9 @@
 
 `almoço`
 
+## período da tarde
+
+
 ### 10' - 15': Quebrando o gelo  
 entendendo diferentes aspectos do seu navegador
 
@@ -59,7 +62,6 @@ entendendo diferentes aspectos do seu navegador
 * security [segurança]
 * audits
 
-## período da tarde
 ### 4 horas com um `break` no meio: [Let the carnage beggin!](https://www.youtube.com/watch?v=I0Er3K9f0vw) _AKA_ fazendo o nosso protótipo do dia
 
 * vamos dissecar o nosso jogo
