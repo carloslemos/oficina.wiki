@@ -1,5 +1,5 @@
 ## 1ª hora
-### 2' max por aluno: apresentação d@s alun@s
+### 2' max por alun@: apresentação d@s alun@s
 
 * nome e de onde veio
 * o que você faz bem
@@ -39,13 +39,16 @@
 
 ### 15': apresentando o jogo para o grupo  
 
-### 15': vamos jogar?  
+### 15' (mais ou menos): vamos jogar?  
 
 * o que funciona no jogo do outro?
 * o que pode melhorar?
 * qual é o melhor jogo?
 
-### 10' - 15': entendendo diferentes aspectos do seu navegador
+`almoço`
+
+### 10' - 15': Quebrando o gelo  
+entendendo diferentes aspectos do seu navegador
 
 * elementos
 * console
@@ -55,14 +58,6 @@
 * profiles [perfis de funcionamento de JS]
 * security [segurança]
 * audits
-
-### tempo restante - configurando nosso amibiente de trabalho
-
-* instalando programas
-* conhecendo o GitHub
-* chamar o seu 1º `hello world`
-
-`almoço`
 
 ## período da tarde
 ### 4 horas com um `break` no meio: [Let the carnage beggin!](https://www.youtube.com/watch?v=I0Er3K9f0vw) _AKA_ fazendo o nosso protótipo do dia
