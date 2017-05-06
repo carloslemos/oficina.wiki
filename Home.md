@@ -4,7 +4,7 @@ Apesar de acreditar que [escrever bem ainda é uma boa tecnologia](https://www.w
 ### Isso aqui é legal...
 ... mas será que dá para planejar um lance como esses aqui sem uma baita™ equipe?
 
-* O Globo [Você consegue escalar um time melhor que o Dream Team?](http://infograficos.oglobo.globo.com/rio-2016/voce-consegue-escalar-um-time-melhor-que-o-dream-team.html)
+* GloboEsporte.com [Velas ao vento](http://app.globoesporte.globo.com/olimpiadas/vela/)
 * Guardian: [The dark side of Guardian comments](https://www.theguardian.com/technology/2016/apr/12/the-dark-side-of-guardian-comments)
 * FiveThirtyEight: [Gun Deaths](https://fivethirtyeight.com/features/gun-deaths/)
 * Buzzfeed: [See Maps Showing Where FBI Planes Are Watching From Above](https://www.buzzfeed.com/peteraldhous/spies-in-the-skies)
