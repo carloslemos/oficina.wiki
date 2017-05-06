@@ -11,9 +11,9 @@ Apesar de acreditar que [escrever bem ainda é uma boa tecnologia](https://www.w
 * Washignton Post: [A New Age of Walls](https://www.washingtonpost.com/graphics/world/border-barriers/global-illegal-immigration-prevention/)
 * NY Times: [The Two Americas of 2016](https://www.nytimes.com/interactive/2016/11/16/us/politics/the-two-americas-of-2016.html)
 
-Bem, __eu__ acredito que sim. Design e desenho são palavras com a mesma raíz da palavra desígnio, que de acordo com Michaelis quer dizer _1 Plano, projeto. 2 Intenção, propósito. 3 Destino_. Na verdade, boa parte do trabalho de programar é seguir uma ideia e abordar os mínimos detalhes do processo. O que não se sabe, se descobre na jornada justamente por saber exatamente onde se quer chegar. __O mais importante é o plano__.
+Design e desenho são palavras com a mesma raíz da palavra desígnio, que de acordo com Michaelis quer dizer _1 Plano, projeto. 2 Intenção, propósito. 3 Destino_. Na verdade, boa parte do trabalho de programar é seguir uma ideia e abordar os mínimos detalhes do processo. O que não se sabe, se descobre na jornada justamente por saber exatamente onde se quer chegar. __O mais importante é o plano__.
   
-Essa oficina visa fornecer ferramentas fundamentais para que você crie protótipos de histórias interativas para testar suas ideias do seu time antes de partir para o ponto mais custoso da execução.
+Essa oficina visa fornecer ferramentas fundamentais para que você crie protótipos de histórias interativas para testar suas ideias antes de partir para o ponto mais custoso da execução.
 
 __baita™__ é uma marca registrada pelo [Craque Neto 10](https://twitter.com/10neto)!
 
