@@ -33,9 +33,13 @@
 
 ## 3ª e 4ª horas
 
-### 30' - 45': mini hackathon - faça o seu newsgame
+### 30' - 45': faça o seu newsgame
+* cada aluno escreve em um post-it um tema que mereça ser abordado
 
-* crie um jogo para __UM__ jogador só baseado em dados/fatos físico.  
+* idealizar em grupo um jogo para __UM__ jogador que seja baseado em dados
+
+* monte um grupo e deci
+* desenhe a ideia do jogo  
 
 ### 15': apresentando o jogo para o grupo  
 
@@ -48,7 +52,6 @@
 `almoço`
 
 ## período da tarde
-
 
 ### 10' - 15': Quebrando o gelo  
 entendendo diferentes aspectos do seu navegador
@@ -64,5 +67,4 @@ entendendo diferentes aspectos do seu navegador
 
 ### 4 horas com um `break` no meio: [Let the carnage beggin!](https://www.youtube.com/watch?v=I0Er3K9f0vw) _AKA_ fazendo o nosso protótipo do dia
 
-* vamos dissecar o nosso jogo
-* separando o que é estilo, o que é estrutura e o que é a parte dinâmica do jogo
+* entrevistando a audiência
