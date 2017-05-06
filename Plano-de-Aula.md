@@ -33,28 +33,57 @@
 
 ## 3ª e 4ª horas
 
-### 30' - 45': faça o seu newsgame
-* cada aluno escreve em um post-it um tema que mereça ser abordado
+### 30': encontre um tema que você acredite que possa ser explorado
+* cada alun@ escreve em um post-it um tema que mereça ser abordado
+* idealizar em grupo uma narrativa interativa para __UMA__ pessoa que seja baseada em dados
+* agrupamento de temas semelhantes
+* montagem dos grupos e distribuição de papéis (decisor, executor, agregador de recursos, entrevistador e entrevistado)
 
-* idealizar em grupo um jogo para __UM__ jogador que seja baseado em dados
+### 40': estabelecendo objetivos  
+* seja otimista: no melhor cenário, qual é o objetivo dessa narrativa
+* seja pessimista: quais as piores coisas que podem acontecer nessa busca e como evitá-las
 
-* monte um grupo e deci
-* desenhe a ideia do jogo  
+### 30' apresentações relâmpagos  
+* cada alun@ tem 3' para apresentar uma ideia que existe no mundo que seja interessante para atingir o objetivo estabelecido
 
-### 15': apresentando o jogo para o grupo  
-
-### 15' (mais ou menos): vamos jogar?  
-
-* o que funciona no jogo do outro?
-* o que pode melhorar?
-* qual é o melhor jogo?
+### até o almoço
+* explicar o que é o rascunho da tarde
+* anotações pessoais do que é importante para você ter no seu rascunho final
+* ideias (tema + tratamento) para execução
 
 `almoço`
 
-## período da tarde
+## 4 horas com um `break` no meio: [Let the carnage beggin!](https://www.youtube.com/watch?v=I0Er3K9f0vw) _AKA_ fazendo o nosso protótipo do dia
 
-### 10' - 15': Quebrando o gelo  
-entendendo diferentes aspectos do seu navegador
+### 45': rascunho da ideia
+* com 3 post-its + 1 folha de papel sulfite rascunhe sua ideia
+* os post-its representam o início, meio e fim do uso da ideia a ser executada
+* mais detalhado possível, as ideias serão escolhidas sem apresentação pessoal
+
+### 30': decidindo
+* colocando os trabalhos na parede
+* mapas de calor
+* críticas velozes
+* pesquisa de tendências
+* decisões finais
+
+### 1h 30': montando o seu protótipo
+
+### 45': entrevistas
+* não conduza as entrevistas
+* somente o entrevistador fala
+* capture sentimentos que você percebe
+* o entrevistado tem sempre razão, nunca o corrija
+
+### 30': discutindo impressões
+* disponha no quadro as ideias capturadas durante as entrevistas
+* discutindo em grupo quais os passos seriam tomados em diante
+* comentar sobre ferramentas de prototipagem digital (keynote e Adobe XD)
+
+`em caso de espera pela manhã ou pela tarde`
+
+## Quebra gelo  
+entendendo diferentes aspectos do seu navegador enquanto se espera
 
 * elementos
 * console
@@ -64,7 +93,3 @@ entendendo diferentes aspectos do seu navegador
 * profiles [perfis de funcionamento de JS]
 * security [segurança]
 * audits
-
-### 4 horas com um `break` no meio: [Let the carnage beggin!](https://www.youtube.com/watch?v=I0Er3K9f0vw) _AKA_ fazendo o nosso protótipo do dia
-
-* entrevistando a audiência
